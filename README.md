@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 # Teamtron Web App
 The idea of this intensive is to create a data-driven team creation application, based on the web.
 
